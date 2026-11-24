@@ -2,13 +2,13 @@
   "checksums": {
     "algorithm": "sha256",
     "files": {
-      "infoblox-tif-adblock.txt": "841554f8619bb1615a8d526a252a56fcd3cfc7fa99dce447db2b54296283253a",
-      "infoblox-tif-domains.txt": "3ad497365ff17394e29c47ede016502f7a9b2811c7516bb82a67f85605ae007c"
+      "infoblox-tif-adblock.txt": "9726f8590ae02d4fa4bddfb4cf5e48dbe44096534c75e44d4c4853f22b6cdf9d",
+      "infoblox-tif-domains.txt": "8f492e9f86282c0994407b1a55c6afe7853f79257eb3544b4c48a9db74d04874"
     }
   },
-  "downloaded_rows": 26820,
-  "duplicates_removed": 13,
-  "generated": "2026-10-31T09:39:31.182942Z",
+  "downloaded_rows": 21837,
+  "duplicates_removed": 11,
+  "generated": "2026-11-24T13:43:51.407411Z",
   "generator": {
     "name": "infoblox-tif-blocklist",
     "version": "0.1.0"
@@ -19,7 +19,7 @@
     "url": "https://github.com/ensmingera/infoblox-tif-blocklist"
   },
   "source": "https://raw.githubusercontent.com/infobloxopen/threat-intelligence/main/indicators/combined.csv",
-  "source_commit": "b2a552cf18136c3e0f578482c63e7b997a743de5",
-  "unique_domains": 26805,
-  "valid_domains": 26805
+  "source_commit": "8bd6a2a198b3c5856089797ce122decfaec369b0",
+  "unique_domains": 21824,
+  "valid_domains": 21824
 }
