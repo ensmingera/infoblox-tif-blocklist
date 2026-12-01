@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg">
   <img alt="build" src="https://img.shields.io/badge/build-pass-green">
-  <img alt="Last generation" src="https://img.shields.io/badge/last_generation-2026.11.24%2013%3A43%20UTC-brightgreen">
+  <img alt="Last generation" src="https://img.shields.io/badge/last_generation-2026.12.01%2021%3A04%20UTC-brightgreen">
 </p>
 
 Automatically generated DNS blocklists based on the public Infoblox Threat Intelligence combined indicator list.
